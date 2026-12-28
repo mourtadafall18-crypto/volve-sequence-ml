@@ -1,0 +1,10 @@
+data
+outputs
+docs
+notebooks
+tests
+.git
+*.db
+*.parquet
+*.las
+*.dlis
